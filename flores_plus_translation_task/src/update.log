@@ -9502,3 +9502,7 @@ INFO : 2026-11-29 14:04:58,485 Checking vocabulary spreadsheet for updates for l
 INFO : 2026-11-29 14:04:59,389 Running update on language: cac
 INFO : 2026-11-29 14:05:05,034 Packet 'cac_5': Second revision complete by user 'petulisat24@gmail.com'. Translation complete.
 INFO : 2026-11-29 14:05:08,469 Saving state to file.
+INFO : 2026-11-29 18:06:07,352 Checking vocabulary spreadsheet for updates for lang 'cac'.
+INFO : 2026-11-29 18:06:08,573 Running update on language: cac
+INFO : 2026-11-29 18:06:10,330 Packet 'cac_6': First translation complete by user 'rsantizogomez@gmail.com'. Submitting for revision.
+INFO : 2026-11-29 18:06:23,536 Saving state to file.
