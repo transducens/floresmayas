@@ -7101,10 +7101,10 @@
         "rev_id": "1u9waegUj0t8VYTqcFSLCcysY6cFd8arwx34v574AfXQ",
         "title": "cac_7",
         "created": "Nov 29 2026 06:08AM",
-        "last_stage_update": "Dec 02 2026 02:47PM",
+        "last_stage_update": "Dec 02 2026 06:08PM",
         "translator": "catarinacarmelo796@gmail.com",
         "revisor": "petulisat24@gmail.com",
-        "stage": "SECOND_TRANSLATION",
+        "stage": "SECOND_REVISION",
         "packet_idx": 7
       },
       "8": {
@@ -7118,7 +7118,17 @@
         "stage": "FIRST_REVISION",
         "packet_idx": 8
       },
-      "9": null,
+      "9": {
+        "tra_id": "1rwmG4E25k4Fr_4lX0W43w7asp9a2y-uSObRWxlEd-go",
+        "rev_id": null,
+        "title": "cac_9",
+        "created": "Dec 02 2026 06:08PM",
+        "last_stage_update": "Dec 02 2026 06:08PM",
+        "translator": "catarinacarmelo796@gmail.com",
+        "revisor": "petulisat24@gmail.com",
+        "stage": "FIRST_TRANSLATION",
+        "packet_idx": 9
+      },
       "10": null
     },
     "prelim_packets": {
@@ -7190,7 +7200,7 @@
       }
     },
     "inactive_translators": {},
-    "spent_additional_revisions": 95,
+    "spent_additional_revisions": 108,
     "translation_complete": false,
     "prelim_translation": false,
     "translation_guide": "1_Yy3PX3s1N03S8c23oSL10YuqR8Q8OS_E8mwNr1WJx8",
