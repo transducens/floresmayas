@@ -7112,10 +7112,10 @@
         "rev_id": "1IagPyYjrYFkcA91CARKK0f2MUVqo8UKaySDsIWna_Zc",
         "title": "cac_8",
         "created": "Nov 30 2026 06:06PM",
-        "last_stage_update": "Dec 02 2026 06:10AM",
+        "last_stage_update": "Dec 04 2026 06:08AM",
         "translator": "rsantizogomez@gmail.com",
         "revisor": "petulisat24@gmail.com",
-        "stage": "FIRST_REVISION",
+        "stage": "SECOND_TRANSLATION",
         "packet_idx": 8
       },
       "9": {
@@ -7131,13 +7131,13 @@
       },
       "10": {
         "tra_id": "1Jvqkgcv9YqGcOwWIxRZou2lhS-hZ_GhNTh5QF9I4p-A",
-        "rev_id": null,
+        "rev_id": "1fJGTKMOU19mBrm4iU5vhO_NT7wA9ipKsWRXwNFGFzNk",
         "title": "cac_10",
         "created": "Dec 03 2026 06:08PM",
-        "last_stage_update": "Dec 03 2026 06:08PM",
+        "last_stage_update": "Dec 04 2026 06:08AM",
         "translator": "catarinacarmelo796@gmail.com",
         "revisor": "petulisat24@gmail.com",
-        "stage": "FIRST_TRANSLATION",
+        "stage": "FIRST_REVISION",
         "packet_idx": 10
       }
     },
