@@ -9577,3 +9577,6 @@ INFO : 2026-12-04 14:05:50,225 Checking to see next available packet for user 'r
 INFO : 2026-12-04 14:05:50,225 Langage 'cac' has no unassigned packets left.
 INFO : 2026-12-04 14:05:53,651 Packet 'cac_9': Second revision complete by user 'petulisat24@gmail.com'. Translation complete.
 INFO : 2026-12-04 14:05:56,338 Saving state to file.
+INFO : 2026-12-04 18:06:00,658 Checking vocabulary spreadsheet for updates for lang 'cac'.
+INFO : 2026-12-04 18:06:01,769 Running update on language: cac
+INFO : 2026-12-04 18:06:05,446 Saving state to file.
