@@ -9602,3 +9602,8 @@ INFO : 2026-12-06 14:04:18,804 Saving state to file.
 INFO : 2026-12-06 18:05:29,399 Checking vocabulary spreadsheet for updates for lang 'cac'.
 INFO : 2026-12-06 18:05:30,623 Running update on language: cac
 INFO : 2026-12-06 18:05:33,407 Saving state to file.
+INFO : 2026-12-06 20:03:52,967 Checking vocabulary spreadsheet for updates for lang 'cac'.
+INFO : 2026-12-06 20:03:54,047 Running update on language: cac
+INFO : 2026-12-06 20:03:57,729 Packet 'cac_8': Second revision complete by user 'petulisat24@gmail.com'. Translation complete.
+INFO : 2026-12-06 20:04:02,253 Packet 'cac_10': Second revision complete by user 'petulisat24@gmail.com'. Translation complete.
+INFO : 2026-12-06 20:04:03,884 Saving state to file.
